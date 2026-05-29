@@ -1,1 +1,0 @@
-# Mandai-Assessment
